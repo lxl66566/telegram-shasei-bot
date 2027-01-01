@@ -16,7 +16,7 @@
     "@types/vhtml": "^2.2.9",
     "typescript": "^7.0.2",
     "vitest": "^5",
-    "wrangler": "^4.54.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@codebam/cf-workers-telegram-bot": "^9.1.3",
