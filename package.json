@@ -19,7 +19,7 @@
     "wrangler": "^4.54.0"
   },
   "dependencies": {
-    "@codebam/cf-workers-telegram-bot": "^9.1.3",
+    "@codebam/cf-workers-telegram-bot": "^12.6.20",
     "telegramify-markdown": "^1.3.2",
     "timespan-parser": "^1.2.0"
   },
